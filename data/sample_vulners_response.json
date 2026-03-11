@@ -1,0 +1,44 @@
+{
+  "result": "OK",
+  "data": {
+    "search": [
+      {
+        "_source": {
+          "id": "CVE-2024-21413",
+          "title": "Microsoft Outlook Remote Code Execution Vulnerability",
+          "severity": "critical",
+          "cvss": {
+            "score": 9.8
+          },
+          "published": "2024-02-13",
+          "href": "https://vulners.com/cve/CVE-2024-21413"
+        }
+      },
+      {
+        "_source": {
+          "id": "CVE-2024-1086",
+          "title": "Linux Kernel netfilter Use-After-Free",
+          "severity": "high",
+          "cvss": {
+            "score": 7.8
+          },
+          "published": "2024-01-29",
+          "href": "https://vulners.com/cve/CVE-2024-1086"
+        }
+      },
+      {
+        "_source": {
+          "id": "CVE-2023-99999",
+          "title": "Example lower risk vulnerability",
+          "severity": "low",
+          "cvss": {
+            "score": 4.0
+          },
+          "published": "2023-10-02",
+          "href": "https://vulners.com/cve/CVE-2023-99999"
+        }
+      }
+    ]
+  }
+}
+

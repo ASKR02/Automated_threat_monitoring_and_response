@@ -1,0 +1,15 @@
+source,threat_type,object,severity,score,action,details
+vulners,high_risk_vulnerability,CVE-2019-25465,high,8.7,alert_high_vulnerability,CVE-2019-25465 Hisilicon HiIpcam V100R003 Information Disclosure via Directory Traversal (CVSS 8.7)
+vulners,high_risk_vulnerability,CVE-2026-31856,critical,9.3,alert_high_vulnerability,CVE-2026-31856 (CVSS 9.3)
+vulners,high_risk_vulnerability,CVE-2026-31839,high,8.2,alert_high_vulnerability,CVE-2026-31839 (CVSS 8.2)
+vulners,high_risk_vulnerability,CVE-2026-20046,high,8.8,alert_high_vulnerability,CVE-2026-20046 (CVSS 8.8)
+vulners,high_risk_vulnerability,CVE-2026-20074,high,7.4,alert_high_vulnerability,CVE-2026-20074 (CVSS 7.4)
+vulners,high_risk_vulnerability,CVE-2026-1993,high,8.8,alert_high_vulnerability,CVE-2026-1993 (CVSS 8.8)
+vulners,high_risk_vulnerability,CVE-2026-1454,high,7.2,alert_high_vulnerability,CVE-2026-1454 (CVSS 7.2)
+vulners,high_risk_vulnerability,CVE-2026-31844,critical,9.0,alert_high_vulnerability,CVE-2026-31844 (CVSS 9.0)
+vulners,high_risk_vulnerability,CVE-2026-2631,critical,9.8,alert_high_vulnerability,CVE-2026-2631 (CVSS 9.8)
+vulners,high_risk_vulnerability,CVE-2026-2413,high,7.5,alert_high_vulnerability,CVE-2026-2413 (CVSS 7.5)
+vulners,high_risk_vulnerability,CVE-2026-21289,high,7.5,alert_high_vulnerability,CVE-2026-21289 (CVSS 7.5)
+suricata,suspicious_ip_activity,185.220.101.12,medium,3.0,simulate_block_ip,Source IP seen 3 times in log window
+suricata,repeated_alert_signature,ET MALWARE Suspicious outbound connection,medium,2.0,notify_repeated_alert,Alert signature repeated 2 times
+suricata,repeated_alert_signature,ET SCAN Potential Nmap Scan,medium,2.0,notify_repeated_alert,Alert signature repeated 2 times

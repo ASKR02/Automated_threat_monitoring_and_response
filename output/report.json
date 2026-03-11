@@ -1,0 +1,128 @@
+[
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2019-25465",
+    "severity": "high",
+    "score": 8.7,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2019-25465 Hisilicon HiIpcam V100R003 Information Disclosure via Directory Traversal (CVSS 8.7)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-31856",
+    "severity": "critical",
+    "score": 9.3,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-31856 (CVSS 9.3)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-31839",
+    "severity": "high",
+    "score": 8.2,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-31839 (CVSS 8.2)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-20046",
+    "severity": "high",
+    "score": 8.8,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-20046 (CVSS 8.8)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-20074",
+    "severity": "high",
+    "score": 7.4,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-20074 (CVSS 7.4)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-1993",
+    "severity": "high",
+    "score": 8.8,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-1993 (CVSS 8.8)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-1454",
+    "severity": "high",
+    "score": 7.2,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-1454 (CVSS 7.2)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-31844",
+    "severity": "critical",
+    "score": 9.0,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-31844 (CVSS 9.0)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-2631",
+    "severity": "critical",
+    "score": 9.8,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-2631 (CVSS 9.8)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-2413",
+    "severity": "high",
+    "score": 7.5,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-2413 (CVSS 7.5)"
+  },
+  {
+    "source": "vulners",
+    "threat_type": "high_risk_vulnerability",
+    "object": "CVE-2026-21289",
+    "severity": "high",
+    "score": 7.5,
+    "action": "alert_high_vulnerability",
+    "details": "CVE-2026-21289 (CVSS 7.5)"
+  },
+  {
+    "source": "suricata",
+    "threat_type": "suspicious_ip_activity",
+    "object": "185.220.101.12",
+    "severity": "medium",
+    "score": 3.0,
+    "action": "simulate_block_ip",
+    "details": "Source IP seen 3 times in log window"
+  },
+  {
+    "source": "suricata",
+    "threat_type": "repeated_alert_signature",
+    "object": "ET MALWARE Suspicious outbound connection",
+    "severity": "medium",
+    "score": 2.0,
+    "action": "notify_repeated_alert",
+    "details": "Alert signature repeated 2 times"
+  },
+  {
+    "source": "suricata",
+    "threat_type": "repeated_alert_signature",
+    "object": "ET SCAN Potential Nmap Scan",
+    "severity": "medium",
+    "score": 2.0,
+    "action": "notify_repeated_alert",
+    "details": "Alert signature repeated 2 times"
+  }
+]

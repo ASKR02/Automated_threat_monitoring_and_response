@@ -1,0 +1,26 @@
+[project]
+name = "automated-threat-monitoring-and-response"
+version = "1.0.0"
+description = "Automated monitoring and response to cyber threats"
+authors = [
+    {name = "ArtemSkripin",email = "skripinai.02@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "requests>=2.32.3,<3.0.0",
+    "pandas>=2.2.3,<3.0.0",
+    "matplotlib>=3.9.2,<4.0.0",
+    "python-dotenv>=1.0.1,<2.0.0",
+    "nuitka>=2.5.7,<3.0.0"
+]
+
+[project.scripts]
+threat-monitor = "src.main:main"
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

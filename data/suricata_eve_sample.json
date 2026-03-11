@@ -1,0 +1,7 @@
+{"timestamp":"2026-03-08T09:00:00.000000+0000","event_type":"alert","src_ip":"185.220.101.12","dest_ip":"10.0.0.15","proto":"TCP","alert":{"severity":1,"signature":"ET MALWARE Suspicious outbound connection"}}
+{"timestamp":"2026-03-08T09:00:05.000000+0000","event_type":"alert","src_ip":"185.220.101.12","dest_ip":"10.0.0.18","proto":"TCP","alert":{"severity":1,"signature":"ET MALWARE Suspicious outbound connection"}}
+{"timestamp":"2026-03-08T09:00:10.000000+0000","event_type":"dns","src_ip":"185.220.101.12","dest_ip":"1.1.1.1","dns":{"type":"query","rrname":"malicious.example","rcode":"NOERROR"}}
+{"timestamp":"2026-03-08T09:01:00.000000+0000","event_type":"alert","src_ip":"203.0.113.77","dest_ip":"10.0.0.22","proto":"UDP","alert":{"severity":2,"signature":"ET SCAN Potential Nmap Scan"}}
+{"timestamp":"2026-03-08T09:01:20.000000+0000","event_type":"alert","src_ip":"203.0.113.77","dest_ip":"10.0.0.23","proto":"UDP","alert":{"severity":2,"signature":"ET SCAN Potential Nmap Scan"}}
+{"timestamp":"2026-03-08T09:01:40.000000+0000","event_type":"flow","src_ip":"198.51.100.45","dest_ip":"10.0.0.30","proto":"TCP"}
+
