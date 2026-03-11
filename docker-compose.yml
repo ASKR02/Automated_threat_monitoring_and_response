@@ -1,10 +1,6 @@
 services:
   server:
     image: automated-threat-monitoring/server:latest
-    build:
-      context: .
-      dockerfile: Docker/Dockerfile
-      target: production
     container_name: threat-monitor-server
     env_file:
       - .env
@@ -13,19 +9,6 @@ services:
     networks:
       - threat_net
 
-#  nginx:
-#    build:
-#      context: .
-#      dockerfile: Docker/nginx.Dockerfile
-#    container_name: threat-monitor-nginx
-#    depends_on:
-#      - server
-#    ports:
-#      - "8080:80"
-#    networks:
-#      - threat_net
-
 networks:
   threat_net:
     name: threat_net
-

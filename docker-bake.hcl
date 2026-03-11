@@ -1,5 +1,5 @@
 group "default" {
-  targets = ["server"]
+  targets = ["server", "poetry_nuitka"]
 }
 
 target "server" {
@@ -9,3 +9,8 @@ target "server" {
   tags       = ["automated-threat-monitoring/server:latest"]
 }
 
+target "poetry_nuitka" {
+  context    = "."
+  dockerfile = "Docker/python_poetry.Dockerfile"
+  tags       = ["python:poetry_nuitka_3.13"]
+}

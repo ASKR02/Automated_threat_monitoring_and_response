@@ -210,3 +210,13 @@ python main.py
 ```
 
 ---
+
+## 4.3 Запуск через Docker
+
+1. Собрать необходимые образы с помощью docker buildx bake -f docker-bake.hcl
+2. Создать папку output локально
+3. Запустить контейнер с помощью docker compose up
+
+Для удобства выполнения команд был написан Makefile.
+
+---

@@ -8,7 +8,7 @@ build-bin:
 	poetry run python -m nuitka --onefile --output-filename=main.bin main.py
 
 docker-build:
-	docker buildx bake
+	docker buildx bake -f docker-bake.hcl
 
 docker-up:
 	docker compose up
