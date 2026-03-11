@@ -1,5 +1,5 @@
 group "default" {
-  targets = ["server", "poetry_nuitka"]
+  targets = ["poetry_nuitka", "server"]
 }
 
 target "server" {
